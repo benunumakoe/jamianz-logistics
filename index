@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Northline Freight | Any Truck. Any Time. Anywhere.</title>
+  <meta name="description" content="Northline Freight — a road freight partner connecting shippers and carriers with reliable capacity, real-time updates, and competitive pricing across the Midwest and beyond." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo-link">
+        <img src="images/logo.png" alt="Northline Freight logo" class="logo" />
+      </a>
+      <nav class="nav">
+        <a href="#industries">Industries</a>
+        <a href="#services">Services</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#quote" class="btn btn-primary">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <p class="eyebrow">ANY TRUCK · ANY TIME · ANYWHERE</p>
+      <h1>Powering America's Freight Forward.</h1>
+      <p class="subhead">
+        We connect shippers and carriers with reliable capacity, guaranteed
+        fulfilment, faster payouts, and competitive pricing.
+      </p>
+      <div class="hero-cta">
+        <a href="#quote" class="btn btn-primary">Ship With Us</a>
+        <a href="#carriers" class="btn btn-secondary">Haul With Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES STRIP -->
+  <section id="industries" class="industries">
+    <div class="container">
+      <h2>Industries We Serve</h2>
+      <div class="chips">
+        <span class="chip">FMCG</span>
+        <span class="chip">Automotive</span>
+        <span class="chip">Retail / E-Commerce</span>
+        <span class="chip">Construction</span>
+        <span class="chip">Manufacturing</span>
+        <span class="chip">Electronics & Durables</span>
+        <span class="chip">Metals & Mining</span>
+        <span class="chip">Oil, Gas & Energy</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <h2>Complete Road Freight Services</h2>
+      <p class="section-lead">Smart logistics solutions, built for your business.</p>
+      <div class="cards">
+        <div class="card">
+          <h3>Full Truckload</h3>
+          <p>53' dry van and flatbed capacity for high-volume, point-to-point moves.</p>
+        </div>
+        <div class="card">
+          <h3>Temperature-Controlled</h3>
+          <p>Reefer freight, food-grade and pharma-compliant, with real-time temperature updates.</p>
+        </div>
+        <div class="card">
+          <h3>Domestic & Cross-Border</h3>
+          <p>Regional lanes and cross-border freight with verified carrier partners.</p>
+        </div>
+        <div class="card">
+          <h3>Expedited</h3>
+          <p>Time-critical loads with team drivers and 24/7 dispatch coverage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTIONS: THREE AUDIENCES -->
+  <section id="solutions" class="section">
+    <div class="container">
+      <h2>Built for Every Side of the Load</h2>
+      <div class="audience-grid">
+
+        <div class="audience">
+          <h3>Ship with Northline</h3>
+          <p class="audience-sub">For shippers who want any truck, any time, anywhere.</p>
+          <ul>
+            <li>Guaranteed truck availability by verified carriers</li>
+            <li>Real-time updates from dispatch to delivery</li>
+            <li>Domestic &amp; cross-border freight</li>
+            <li>Competitive pricing on every shipment</li>
+          </ul>
+          <a href="#quote" class="btn btn-primary">Request a Quote</a>
+        </div>
+
+        <div class="audience" id="carriers">
+          <h3>Drive with Northline</h3>
+          <p class="audience-sub">For single-truck owners and fleet owners.</p>
+          <ul>
+            <li>Earn more with regular loads</li>
+            <li>Bid, win &amp; haul</li>
+            <li>No middlemen</li>
+            <li>Get reverse loads, no empty miles</li>
+          </ul>
+          <a href="#quote" class="btn btn-secondary-dark">Apply to Haul</a>
+        </div>
+
+        <div class="audience">
+          <h3>Scale with Northline</h3>
+          <p class="audience-sub">For large enterprises.</p>
+          <ul>
+            <li>100% fulfilment on delivery</li>
+            <li>Verified &amp; compliant vendors</li>
+            <li>Onboard your own vendors</li>
+            <li>Guaranteed truck availability</li>
+          </ul>
+          <a href="#quote" class="btn btn-primary">Talk to Sales</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2>Seamless Freight, End to End</h2>
+      <p class="section-lead">
+        Shippers raise requests by phone, email, or our portal. We structure them
+        instantly and match them with verified carriers who receive load
+        opportunities in real time.
+      </p>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">1</span>
+          <h3>Request</h3>
+          <p>Send your load details by form, phone, or email.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <h3>Match</h3>
+          <p>We match your freight to a verified carrier and confirm pricing.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <h3>Move</h3>
+          <p>Real-time updates from pickup to delivery.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">4</span>
+          <h3>Deliver</h3>
+          <p>Proof of delivery and fast, transparent settlement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="section">
+    <div class="container">
+      <h2>Values That Run in the Code</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Tech-First by Design</h3>
+          <ul>
+            <li>Digital demand and capacity mapping</li>
+            <li>Zero paperwork</li>
+            <li>Seamless workflows for shippers and carriers</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Sustainability &amp; Safety</h3>
+          <ul>
+            <li>Smart load matching reduces empty miles</li>
+            <li>HSE-compliant operations</li>
+            <li>Safety checks on every truck</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Trust &amp; Transparency</h3>
+          <ul>
+            <li>Verified fleets and drivers</li>
+            <li>End-to-end freight documentation</li>
+            <li>Guaranteed 48-hour payment workflows</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE FORM / CTA -->
+  <section id="quote" class="section section-dark">
+    <div class="container narrow">
+      <h2>Ready to Move Freight?</h2>
+      <p>Tell us the load — we'll respond within 2 business hours.</p>
+      <form action="https://formspree.io/f/your-form-id" method="POST" class="quote-form">
+        <label>Name <input type="text" name="name" required /></label>
+        <label>Company <input type="text" name="company" /></label>
+        <label>Phone <input type="tel" name="phone" required /></label>
+        <label>Email <input type="email" name="email" required /></label>
+        <label>Origin <input type="text" name="origin" placeholder="City, ST" /></label>
+        <label>Destination <input type="text" name="destination" placeholder="City, ST" /></label>
+        <label>Equipment <input type="text" name="equipment" placeholder="Dry van, reefer, etc." /></label>
+        <label>Notes <textarea name="notes" rows="3" placeholder="Weight, commodity, pickup date…"></textarea></label>
+        <button type="submit" class="btn btn-primary">Send Request</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Northline Freight</strong><br />
+        DOT #2847193 · MC #941028<br />
+        4820 W Industrial Pkwy, Joliet, IL 60431
+      </div>
+      <div>
+        Dispatch: <a href="tel:+13125550142">(312) 555-0142</a><br />
+        Email: <a href="mailto:dispatch@northlinefreight.example">dispatch@northlinefreight.example</a><br />
+        Hours: Mon–Fri 6am–8pm CT · 24/7 after-hours dispatch
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
