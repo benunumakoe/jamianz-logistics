@@ -1,0 +1,67 @@
+:root {
+  --navy: #0f2547;
+  --gold: #c9a227;
+  --white: #ffffff;
+  --gray: #f4f6f8;
+  --text: #1e2530;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, sans-serif; color: var(--text); line-height: 1.6; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+.narrow { max-width: 640px; }
+
+/* Buttons */
+.btn { display: inline-block; padding: 14px 24px; border-radius: 6px; font-weight: 600; transition: opacity .15s; }
+.btn:hover { opacity: .9; }
+.btn-primary { background: var(--gold); color: var(--navy); }
+.btn-secondary { background: transparent; color: var(--white); border: 2px solid var(--white); }
+
+/* Header */
+.site-header { position: sticky; top: 0; background: var(--navy); z-index: 10; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.logo { height: 44px; }
+.nav { display: flex; gap: 24px; align-items: center; color: var(--white); }
+.nav a:not(.btn) { font-weight: 500; }
+
+/* Hero */
+.hero { background: linear-gradient(rgba(15,37,71,.85), rgba(15,37,71,.85)), url('../images/truck-hero.jpg') center/cover; color: var(--white); padding: 96px 0; text-align: center; }
+.hero h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); max-width: 800px; margin: 0 auto 16px; }
+.subhead { font-size: 1.1rem; opacity: .9; margin-bottom: 32px; }
+.hero-cta { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+
+/* Trust bar */
+.trust-bar { background: var(--navy); color: var(--white); padding: 20px 0; }
+.trust-inner { display: flex; justify-content: space-around; gap: 24px; flex-wrap: wrap; text-align: center; font-size: .95rem; }
+
+/* Sections */
+.section { padding: 80px 0; }
+.section-alt { background: var(--gray); }
+.section h2 { font-size: 1.8rem; margin-bottom: 24px; color: var(--navy); }
+.services-list { list-style: none; display: grid; gap: 12px; }
+.services-list li { padding-left: 20px; position: relative; }
+.services-list li::before { content: "▸"; color: var(--gold); position: absolute; left: 0; }
+
+/* Gallery */
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.gallery img { border-radius: 8px; aspect-ratio: 4/3; object-fit: cover; }
+
+/* Form */
+.quote-form { display: grid; gap: 16px; }
+.quote-form label { display: grid; gap: 6px; font-weight: 500; font-size: .95rem; }
+.quote-form input, .quote-form textarea { padding: 12px; border: 1px solid #cfd6df; border-radius: 6px; font: inherit; }
+.quote-form button { justify-self: start; cursor: pointer; border: none; }
+
+/* Footer */
+.site-footer { background: var(--navy); color: var(--white); padding: 40px 0; font-size: .9rem; }
+.footer-inner { display: flex; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+.site-footer a { color: var(--gold); }
+
+/* Mobile */
+@media (max-width: 640px) {
+  .nav a:not(.btn) { display: none; }
+  .trust-inner { flex-direction: column; gap: 12px; }
+  .footer-inner { flex-direction: column; }
+}
