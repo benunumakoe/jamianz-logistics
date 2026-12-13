@@ -1,4 +1,3 @@
-// Smooth scroll for anchor links
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', e => {
     const target = document.querySelector(anchor.getAttribute('href'));
@@ -9,7 +8,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   });
 });
 
-// Basic form feedback (Formspree handles submission)
 const form = document.querySelector('.quote-form');
 if (form) {
   form.addEventListener('submit', () => {
