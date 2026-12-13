@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>[COMPANY NAME] | [Equipment Type] Trucking — [Region]</title>
-  <meta name="description" content="[COMPANY NAME] — family-owned [equipment] carrier serving [region]. Fully insured, DOT #[DOT]. Request a quote or call dispatch." />
+  <title>Ridgeline Freight Co. | Dry Van & Reefer Trucking — Midwest to Southeast</title>
+  <meta name="description" content="Ridgeline Freight Co. — family-owned dry van and reefer carrier serving the Midwest and Southeast. Fully insured, DOT #2847193. Request a quote or call dispatch." />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
@@ -13,7 +13,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#" class="logo-link">
-        <img src="images/logo.png" alt="[COMPANY NAME] logo" class="logo" />
+        <img src="images/logo.png" alt="Ridgeline Freight Co. logo" class="logo" />
       </a>
       <nav class="nav">
         <a href="#services">Services</a>
@@ -26,12 +26,12 @@
   <!-- HERO -->
   <section class="hero">
     <div class="container hero-inner">
-      <h1>[EQUIPMENT] freight, [REGION] to [REGION], on time.</h1>
+      <h1>Dry van and reefer freight, Midwest to Southeast, on time.</h1>
       <p class="subhead">
-        Family-owned since [YEAR]. [N] trucks. Fully insured. DOT #[DOT] · MC #[MC].
+        Family-owned since 2011. 18 trucks. Fully insured. DOT #2847193 · MC #941028.
       </p>
       <div class="hero-cta">
-        <a href="tel:+1[PHONE]" class="btn btn-primary">Call Dispatch: [PHONE]</a>
+        <a href="tel:+13125550142" class="btn btn-primary">Call Dispatch: (312) 555-0142</a>
         <a href="#quote" class="btn btn-secondary">Request a Quote</a>
       </div>
     </div>
@@ -40,10 +40,10 @@
   <!-- TRUST BAR -->
   <section class="trust-bar">
     <div class="container trust-inner">
-      <div class="trust-item"><strong>DOT</strong> #[DOT]</div>
-      <div class="trust-item"><strong>MC</strong> #[MC]</div>
-      <div class="trust-item"><strong>Fully Insured</strong> $[COVERAGE]</div>
-      <div class="trust-item"><strong>Since [YEAR]</strong> [N] trucks</div>
+      <div class="trust-item"><strong>DOT</strong> #2847193</div>
+      <div class="trust-item"><strong>MC</strong> #941028</div>
+      <div class="trust-item"><strong>Fully Insured</strong> $1M auto liability</div>
+      <div class="trust-item"><strong>Since 2011</strong> 18 trucks</div>
     </div>
   </section>
 
@@ -52,10 +52,10 @@
     <div class="container">
       <h2>What We Haul</h2>
       <ul class="services-list">
-        <li><strong>[Service 1]</strong> — e.g., 53' dry van, full truckload</li>
-        <li><strong>[Service 2]</strong> — e.g., reefer, food-grade</li>
-        <li><strong>[Service 3]</strong> — e.g., 48 states, no-touch freight</li>
-        <li><strong>[Service 4]</strong> — e.g., expedited / team drivers</li>
+        <li><strong>53' Dry Van, Full Truckload</strong> — general freight, no-touch, drop-and-hook available</li>
+        <li><strong>Reefer, Food-Grade</strong> — temperature-controlled, FSMA-compliant, 34°–65° range</li>
+        <li><strong>48 States</strong> — core lanes Midwest ↔ Southeast, backhauls available</li>
+        <li><strong>Expedited & Team Drivers</strong> — time-critical loads, 24/7 dispatch</li>
       </ul>
     </div>
   </section>
@@ -65,8 +65,11 @@
     <div class="container">
       <h2>Why Shippers Choose Us</h2>
       <p>
-        [1–2 sentence story: who started the company, why, and what you
-        promise shippers — e.g., "real-time updates, no excuses."]
+        Ridgeline Freight started in 2011 with one truck and a simple promise:
+        answer the phone, communicate early, and deliver when we say we will.
+        Fourteen years later, that promise still runs the company. Every load
+        gets a real dispatcher, real-time updates, and a driver who treats your
+        freight like it's going to their own dock.
       </p>
     </div>
   </section>
@@ -76,9 +79,9 @@
     <div class="container">
       <h2>Our Fleet</h2>
       <div class="gallery">
-        <img src="images/truck-1.jpg" alt="[COMPANY NAME] truck" />
-        <img src="images/truck-2.jpg" alt="[COMPANY NAME] trailer" />
-        <img src="images/truck-3.jpg" alt="[COMPANY NAME] fleet" />
+        <img src="images/truck-1.jpg" alt="Ridgeline Freight dry van tractor" />
+        <img src="images/truck-2.jpg" alt="Ridgeline Freight reefer trailer" />
+        <img src="images/truck-3.jpg" alt="Ridgeline Freight fleet at terminal" />
       </div>
     </div>
   </section>
@@ -87,16 +90,16 @@
   <section id="quote" class="section section-alt">
     <div class="container narrow">
       <h2>Request a Quote</h2>
-      <p>Tell us the load — we'll respond within [X] hours.</p>
-      <form action="https://formspree.io/f/[FORMSPREE_ID]" method="POST" class="quote-form">
+      <p>Tell us the load — we'll respond within 2 business hours.</p>
+      <form action="https://formspree.io/f/your-form-id" method="POST" class="quote-form">
         <label>Name <input type="text" name="name" required /></label>
         <label>Company <input type="text" name="company" /></label>
         <label>Phone <input type="tel" name="phone" required /></label>
         <label>Email <input type="email" name="email" required /></label>
-        <label>Origin <input type="text" name="origin" /></label>
-        <label>Destination <input type="text" name="destination" /></label>
-        <label>Equipment <input type="text" name="equipment" /></label>
-        <label>Notes <textarea name="notes" rows="3"></textarea></label>
+        <label>Origin <input type="text" name="origin" placeholder="City, ST" /></label>
+        <label>Destination <input type="text" name="destination" placeholder="City, ST" /></label>
+        <label>Equipment <input type="text" name="equipment" placeholder="Dry van, reefer, etc." /></label>
+        <label>Notes <textarea name="notes" rows="3" placeholder="Weight, commodity, pickup date…"></textarea></label>
         <button type="submit" class="btn btn-primary">Send Request</button>
       </form>
     </div>
@@ -106,14 +109,14 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong>[COMPANY NAME]</strong><br />
-        DOT #[DOT] · MC #[MC]<br />
-        [ADDRESS]
+        <strong>Ridgeline Freight Co.</strong><br />
+        DOT #2847193 · MC #941028<br />
+        4820 W Industrial Pkwy, Joliet, IL 60431
       </div>
       <div>
-        Dispatch: <a href="tel:+1[PHONE]">[PHONE]</a><br />
-        Email: <a href="mailto:[EMAIL]">[EMAIL]</a><br />
-        Hours: [HOURS]
+        Dispatch: <a href="tel:+13125550142">(312) 555-0142</a><br />
+        Email: <a href="mailto:dispatch@ridgelinefreight.example">dispatch@ridgelinefreight.example</a><br />
+        Hours: Mon–Fri 6am–8pm CT · 24/7 after-hours dispatch
       </div>
     </div>
   </footer>
